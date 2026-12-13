@@ -1,0 +1,40 @@
+name: 100 Days of DSA Daily Publisher
+
+on:
+  schedule:
+    # Runs daily at 8:47 PM IST (15:17 UTC)
+    - cron: "17 15 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish-dsa:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main branch
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Fetch queue branch
+        run: git fetch origin queue:refs/remotes/origin/queue
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Publish next DSA solution
+        id: publish
+        run: python scripts/publish_day.py
+
+      - name: Commit and push daily solution
+        if: steps.publish.outputs.committed == 'true'
+        run: |
+          git config user.name "LavishNarayan"
+          git config user.email "lavishnarayan@gmail.com"
+          git add solutions/ README.md .published.json
+          git commit -m "${{ steps.publish.outputs.commit_msg }}"
+          git push origin main
