@@ -1,7 +1,8 @@
 {
-  "day": 2,
+  "day": 3,
   "files": [
     "problems/001_two_sum.py",
-    "problems/002_contains_duplicate.py"
+    "problems/002_contains_duplicate.py",
+    "problems/003_valid_anagram.py"
   ]
 }
