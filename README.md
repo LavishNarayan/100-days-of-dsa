@@ -6,3 +6,4 @@
 | Day 002 | Contains Duplicate | [002_contains_duplicate.py](solutions/Day-002/002_contains_duplicate.py) | 2026-12-15 |
 | Day 003 | Valid Anagram | [003_valid_anagram.py](solutions/Day-003/003_valid_anagram.py) | 2026-12-16 |
 | Day 004 | Group Anagrams | [004_group_anagrams.py](solutions/Day-004/004_group_anagrams.py) | 2026-12-16 |
+| Day 005 | Top K Frequent Elements | [005_top_k_frequent_elements.py](solutions/Day-005/005_top_k_frequent_elements.py) | 2026-12-17 |
