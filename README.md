@@ -8,3 +8,4 @@
 | Day 004 | Group Anagrams | [004_group_anagrams.py](solutions/Day-004/004_group_anagrams.py) | 2026-12-16 |
 | Day 005 | Top K Frequent Elements | [005_top_k_frequent_elements.py](solutions/Day-005/005_top_k_frequent_elements.py) | 2026-12-17 |
 | Day 006 | Product Of Array Except Self | [006_product_of_array_except_self.py](solutions/Day-006/006_product_of_array_except_self.py) | 2026-12-18 |
+| Day 007 | Valid Sudoku | [007_valid_sudoku.py](solutions/Day-007/007_valid_sudoku.py) | 2026-12-19 |

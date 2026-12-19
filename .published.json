@@ -1,11 +1,12 @@
 {
-  "day": 6,
+  "day": 7,
   "files": [
     "problems/001_two_sum.py",
     "problems/002_contains_duplicate.py",
     "problems/003_valid_anagram.py",
     "problems/004_group_anagrams.py",
     "problems/005_top_k_frequent_elements.py",
-    "problems/006_product_of_array_except_self.py"
+    "problems/006_product_of_array_except_self.py",
+    "problems/007_valid_sudoku.py"
   ]
 }
