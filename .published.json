@@ -1,5 +1,5 @@
 {
-  "day": 8,
+  "day": 9,
   "files": [
     "problems/001_two_sum.py",
     "problems/002_contains_duplicate.py",
@@ -8,6 +8,7 @@
     "problems/005_top_k_frequent_elements.py",
     "problems/006_product_of_array_except_self.py",
     "problems/007_valid_sudoku.py",
-    "problems/008_encode_and_decode_strings.py"
+    "problems/008_encode_and_decode_strings.py",
+    "problems/009_longest_consecutive_sequence.py"
   ]
 }
