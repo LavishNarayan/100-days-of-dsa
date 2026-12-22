@@ -11,3 +11,4 @@
 | Day 007 | Valid Sudoku | [007_valid_sudoku.py](solutions/Day-007/007_valid_sudoku.py) | 2026-12-19 |
 | Day 008 | Encode And Decode Strings | [008_encode_and_decode_strings.py](solutions/Day-008/008_encode_and_decode_strings.py) | 2026-12-20 |
 | Day 009 | Longest Consecutive Sequence | [009_longest_consecutive_sequence.py](solutions/Day-009/009_longest_consecutive_sequence.py) | 2026-12-21 |
+| Day 010 | Majority Element | [010_majority_element.py](solutions/Day-010/010_majority_element.py) | 2026-12-22 |
