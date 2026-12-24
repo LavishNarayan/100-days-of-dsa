@@ -13,3 +13,4 @@
 | Day 009 | Longest Consecutive Sequence | [009_longest_consecutive_sequence.py](solutions/Day-009/009_longest_consecutive_sequence.py) | 2026-12-21 |
 | Day 010 | Majority Element | [010_majority_element.py](solutions/Day-010/010_majority_element.py) | 2026-12-22 |
 | Day 011 | Valid Palindrome | [011_valid_palindrome.py](solutions/Day-011/011_valid_palindrome.py) | 2026-12-23 |
+| Day 012 | Two Sum Ii Sorted Array | [012_two_sum_ii_sorted_array.py](solutions/Day-012/012_two_sum_ii_sorted_array.py) | 2026-12-24 |
