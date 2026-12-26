@@ -15,3 +15,4 @@
 | Day 011 | Valid Palindrome | [011_valid_palindrome.py](solutions/Day-011/011_valid_palindrome.py) | 2026-12-23 |
 | Day 012 | Two Sum Ii Sorted Array | [012_two_sum_ii_sorted_array.py](solutions/Day-012/012_two_sum_ii_sorted_array.py) | 2026-12-24 |
 | Day 013 | Three Sum | [013_three_sum.py](solutions/Day-013/013_three_sum.py) | 2026-12-25 |
+| Day 014 | Container With Most Water | [014_container_with_most_water.py](solutions/Day-014/014_container_with_most_water.py) | 2026-12-26 |
