@@ -1,5 +1,5 @@
 {
-  "day": 14,
+  "day": 15,
   "files": [
     "problems/001_two_sum.py",
     "problems/002_contains_duplicate.py",
@@ -14,6 +14,7 @@
     "problems/011_valid_palindrome.py",
     "problems/012_two_sum_ii_sorted_array.py",
     "problems/013_three_sum.py",
-    "problems/014_container_with_most_water.py"
+    "problems/014_container_with_most_water.py",
+    "problems/015_trapping_rain_water.py"
   ]
 }
