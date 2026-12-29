@@ -17,3 +17,4 @@
 | Day 013 | Three Sum | [013_three_sum.py](solutions/Day-013/013_three_sum.py) | 2026-12-25 |
 | Day 014 | Container With Most Water | [014_container_with_most_water.py](solutions/Day-014/014_container_with_most_water.py) | 2026-12-26 |
 | Day 015 | Trapping Rain Water | [015_trapping_rain_water.py](solutions/Day-015/015_trapping_rain_water.py) | 2026-12-27 |
+| Day 016 | Move Zeroes | [016_move_zeroes.py](solutions/Day-016/016_move_zeroes.py) | 2026-12-29 |
