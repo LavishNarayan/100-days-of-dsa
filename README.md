@@ -20,3 +20,4 @@
 | Day 016 | Move Zeroes | [016_move_zeroes.py](solutions/Day-016/016_move_zeroes.py) | 2026-12-29 |
 | Day 017 | Best Time To Buy And Sell Stock | [017_best_time_to_buy_and_sell_stock.py](solutions/Day-017/017_best_time_to_buy_and_sell_stock.py) | 2026-12-29 |
 | Day 018 | Longest Substring Without Repeating Characters | [018_longest_substring_without_repeating_characters.py](solutions/Day-018/018_longest_substring_without_repeating_characters.py) | 2026-12-30 |
+| Day 019 | Shortest Subarray with Sum at Least K (LC 862 · Monotonic Deque · Time: O(n), Space: O(n)) | [019_shortest_subarray_with_sum_at_least_k.py](solutions/Day-019/019_shortest_subarray_with_sum_at_least_k.py) | 2026-12-31 |
