@@ -22,3 +22,4 @@
 | Day 018 | Longest Substring Without Repeating Characters | [018_longest_substring_without_repeating_characters.py](solutions/Day-018/018_longest_substring_without_repeating_characters.py) | 2026-12-30 |
 | Day 019 | Shortest Subarray with Sum at Least K (LC 862 · Monotonic Deque · Time: O(n), Space: O(n)) | [019_shortest_subarray_with_sum_at_least_k.py](solutions/Day-019/019_shortest_subarray_with_sum_at_least_k.py) | 2026-12-31 |
 | Day 019 | Longest Repeating Character Replacement | [019_longest_repeating_character_replacement.py](solutions/Day-019/019_longest_repeating_character_replacement.py) | 2026-12-31 |
+| Day 020 | Maximum Sum of Distinct Subarrays With Length K (LC 2461 · Hash Set · Time: O(n), Space: O(k)) | [020_maximum_sum_of_distinct_subarrays_with_length_k.py](solutions/Day-020/020_maximum_sum_of_distinct_subarrays_with_length_k.py) | 2027-01-01 |
